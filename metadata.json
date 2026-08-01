@@ -1,0 +1,6 @@
+{
+  "name": "AURACLUB",
+  "description": "Effortless Style. Personal Presence. Luxury AI-Powered Fashion Experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
